@@ -9,7 +9,6 @@ document.getElementById('menu_sosisons').textContent = user_sosisons
 
 
 start_btn.addEventListener('click', () => {
-    const today = new Date().toLocaleDateString()
 
     if (localStorage.getItem('date_eat') === today) {
         alert('Вы сегодня уже ели сосисон! Приходите завтра!')
@@ -100,6 +99,7 @@ olivye8_btn.addEventListener('click', () => {
     setTimeout(function () {
         olivye9.style.display = "none"
         olivye10.style.display = "flex"
+        const today = new Date().toLocaleDateString()
         localStorage.setItem('date_eat', today)
         user_sosisons += 1
         localStorage.setItem('user_sosisons', user_sosisons)
