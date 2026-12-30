@@ -6,7 +6,7 @@ const to_menu = document.querySelectorAll('.to_menu')
 const sosisons = document.getElementById('sosisons')
 let user_sosisons = Number(localStorage.getItem('user_sosisons')) || 0
 document.getElementById('menu_sosisons').textContent = user_sosisons
-
+const today = new Date().toLocaleDateString()
 
 start_btn.addEventListener('click', () => {
 
@@ -99,7 +99,6 @@ olivye8_btn.addEventListener('click', () => {
     setTimeout(function () {
         olivye9.style.display = "none"
         olivye10.style.display = "flex"
-        const today = new Date().toLocaleDateString()
         localStorage.setItem('date_eat', today)
         user_sosisons += 1
         localStorage.setItem('user_sosisons', user_sosisons)
