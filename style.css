@@ -1,0 +1,63 @@
+@font-face {
+    font-family: "Pixel"; 
+    src: url("font/Puzzle-Tale-Pixel-Regular.ttf") format("truetype");
+    font-weight: normal; 
+    font-style: normal;  
+    font-display: swap;  
+}
+
+body {
+    font-family: "Pixel", sans-serif;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(img/);
+    
+}
+
+.menu,
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    text-decoration: none;
+    font-size: x-large;
+    font-family: "Pixel";
+    width: 300px;
+    height: 50px;
+    border: 3px red solid;
+    border-radius: 30px;
+    background-color: whitesmoke;
+    margin-top: 5px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    
+    cursor: pointer;
+    color: white;
+    background-color: red;
+    
+}
+
+.h {
+    font-size: clamp(50px, 8vw, 100px);
+    
+}
+
+.date {
+    margin-top: 200px;
+    margin-bottom: 200px;
+    font-size: clamp(16px, 3vw, 32px);
+}
+
+.info,
+.sosisons {
+    display: none;
+}
