@@ -17,15 +17,31 @@ body {
     
 }
 
+div {
+    transition: all 0.2s ease;
+}
+
 .menu,
-.info {
+.info,
+.sosisons,
+.olivye1,
+.olivye2,
+.olivye3,
+.olivye4,
+.olivye5,
+.olivye6,
+.olivye7,
+.olivye8,
+.olivye9,
+.olivye10 {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
 }
 
-button {
+button,
+.status_bar {
     text-decoration: none;
     font-size: x-large;
     font-family: "Pixel";
@@ -47,8 +63,16 @@ button:hover {
 }
 
 .h {
-    font-size: clamp(50px, 8vw, 100px);
+    font-size: clamp(30px, 8vw, 100px);
     
+}
+
+.hh {
+    font-size: clamp(30px, 6vw, 60px);
+    text-align: justify;
+    text-align-last: center;
+    margin-left: 20px;
+    margin-right: 20px;
 }
 
 .date {
@@ -58,6 +82,54 @@ button:hover {
 }
 
 .info,
-.sosisons {
+.sosisons,
+.olivye1,
+.olivye2,
+.olivye3,
+.olivye4,
+.olivye5,
+.olivye6,
+.olivye7,
+.olivye8,
+.olivye9,
+.olivye10 {
     display: none;
+}
+
+img {
+    margin-bottom: 40px;
+    width: clamp(300px, 50vw, 700px);
+    height: clamp(50px, 50vh, 800px);
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.olivye9_btn {
+    display: none;
+}
+
+.status_bar {
+    display: flex;
+    align-items: center;
+}
+
+.status {
+    width: 4px;
+    height: 70px;
+    background-color: red;
+    border-radius: 50px;
+    transition: all;
+}
+
+.move-40s {
+    animation: slide 40s linear forwards;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(300px);
+    }
 }

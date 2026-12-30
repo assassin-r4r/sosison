@@ -6,12 +6,16 @@
     <title>Сосисон Приключения</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body>  
+
+    <!-- Меню -->
+
     <div class="menu" id="menu">
         <p class="h">Сосисон Приключения</p>
-        <button class="start-btn">Играть</button>
+        <button class="start-btn" id="start_btn">Играть</button>
         <br>
         <button id="info_btn">О игре</button>
+        <p class="date">Вы съели <span id="menu_sosisons">0</span></p>
         <!-- <p class="date">Сейчас <a href="">18:00</a></p> -->
         <p>v.1.0.WEB</p>
     </div>
@@ -20,11 +24,88 @@
         <p class="h">О игре</p>
         <p>Разработчик: Илья Рожков</p>
         <p>Дата выхода WEB-версии: 31.01.2026</p>
-        <button id="to_menu">Назад</button>
+        <button class="to_menu">Назад</button>
     </div>
 
     <div class="sosisons" id="sosisons">
         <p class="h">Что сегодня будешь кушать?</p>
+        <button id="to_olivye">🎄 Оливье с сосисоном</button>
+        <button class="to_menu">Назад</button>
+    </div>
+
+    <!-- Оливье с сосисоном -->
+
+    <div class="olivye1" id="olivye1">
+        <p class="hh">Вымойте и отварите 🥔 картофель, 🥕 морковь и 🥚 яйца</p>
+        <img src="img/olivye/olivye1.jpg">
+        <button id="olivye1_btn">Отварить</button>
+    </div>
+
+
+    <div class="olivye2" id="olivye2">
+        <p class="hh">Пока варятся овощи и яйца, 🔪 нарежем сосисон кружочками</p>
+        <img src="img/olivye/olivye2.jpg">
+        <button id="olivye2_btn">Нарезать</button>
+    </div>
+
+
+    <div class="olivye3" id="olivye3">
+        <p class="hh">Возьмите немного маринованных огурчиков и 🔪 нарежьте их кубиками</p>
+        <img src="img/olivye/olivye3.jpg">
+        <button id="olivye3_btn">Нарезать</button>
+    </div>
+
+
+    <div class="olivye4" id="olivye4">
+        <p class="hh">🥔Овощи и яйца сварились! Очистите их</p>
+        <img src="img/olivye/olivye4.jpg">
+        <button id="olivye4_btn">Очистить</button>
+    </div>
+
+
+    <div class="olivye5" id="olivye5">
+        <p class="hh">🔪Аккуратно нарежьте кубиками</p>
+        <img src="img/olivye/olivye5.jpg">
+        <button id="olivye5_btn">Нарезать</button>
+    </div>
+
+
+    <div class="olivye6" id="olivye6">
+        <p class="hh">Сложите все ингридиенты в тарелку 🍽, а также добавьте зелёный горошек</p>
+        <img src="img/olivye/olivye6.jpg">
+        <button id="olivye6_btn">Сложить</button>
+    </div>
+
+
+    <div class="olivye7" id="olivye7">
+        <p class="hh">Добавьте по вкусу:</p>
+        <img src="img/olivye/olivye7.jpg">
+        <button class="olivye7_btn">Майонез</button>
+        <button class="olivye7_btn">Соль 🧂</button>
+        <button class="olivye7_btn">Всё сразу 😋</button>
+        <button class="olivye7_btn">❌Ничего не добавлять❌</button>
+    </div>
+
+
+    <div class="olivye8" id="olivye8">
+        <p class="hh">🎉 Готово! Вы приготовили 🥗 оливье с сосисоном! Поскорее же съешьте его!</p>
+        <img src="img/olivye/olivye8.jpg">
+        <button id="olivye8_btn">😋 Кушать оливье</button>
+    </div>
+
+
+    <div class="olivye9" id="olivye9">
+        <p class="hh">😋 Кушаем оливье с сосисоном...</p>
+        <img src="img/olivye/olivye9.jpg">
+        <div class="status_bar"><div class="status" id="status"></div></div>
+        
+    </div>
+
+
+    <div class="olivye10" id="olivye10">
+        <p class="hh">Вы скушали 🥗 оливье с сосисоном!</p>
+        <img src="img/olivye/olivye10.jpg">
+        <button id="olivye10_btn">Ура!</button>
     </div>
 
     <script src="code.js"></script>
